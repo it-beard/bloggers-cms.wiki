@@ -21,11 +21,16 @@ The main entity of the system is **Person**
 - To be discussed how to save location in uniq standard (up to the city, without certain address)
 
 ### Fields
-- Country (from the base???)
+- Country
 - City (from the base???)
-- Coordinates (for map)???
+- Coordinates
 - IsDefault (bool) - only one location can be the default
 
 
 ## Links
-Just a bunch of string links to the internet-resources about\owned by a person. Link validation should be implemented (https://, etc)
+Just a bunch of string links to the internet-resources about\owned by a person. Link validation should be implemented (https://, dot)
+
+### Fields 
+- ID
+- Link
+- Description
