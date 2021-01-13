@@ -1,1 +1,1 @@
-(c) АйТиБорода
+Created with the support of the channel [АйТиБорода](https://youtube.com/itbeard)
