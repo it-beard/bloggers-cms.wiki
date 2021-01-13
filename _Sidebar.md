@@ -1,4 +1,4 @@
 - Home
 - Project info
-  -Entities
+  - Entities
 - [Code Conventions](https://github.com/itbeard/people-discovery-system/wiki/Code-Standards-and-Naming-Conventions)
