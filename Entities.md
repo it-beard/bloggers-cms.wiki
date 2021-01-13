@@ -23,6 +23,7 @@ The main entity of the system is **Person**
 ### Fields
 - Country (from the base???)
 - City (from the base???)
+- Coordinates (for map)???
 - IsDefault (bool) - only one location can be the default
 
 
