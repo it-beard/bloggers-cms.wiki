@@ -10,6 +10,11 @@ The main entity of the system is **Person**
 - Links (many-to-many)
 - Info (text)
 - Rate (int) - can be from 0 to 100 and used to understanding how attractable/hot user for the show
+- Status (0 - Archived, 1 - Active)
+- CreatedAt (UTC DateTime, not null)
+- UpdatedAt (UTC DateTime, nullable)
+- ArchivedAt (UTC DateTime, nullable)
+- UnarchivedAt (UTC DateTime, nullable)
 
 
 ## Location
