@@ -23,7 +23,7 @@ The main entity of the system is **Person**
 ### Fields
 - Country
 - City (from the base???)
-- Coordinates
+- Coordinates - from Google API
 - IsDefault (bool) - only one location can be the default
 
 
