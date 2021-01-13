@@ -1,1 +1,4 @@
-hhhh
+- Home
+- Project info
+  -Entities
+- [Code Conventions](https://github.com/itbeard/people-discovery-system/wiki/Code-Standards-and-Naming-Conventions)
