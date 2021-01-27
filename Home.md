@@ -5,7 +5,7 @@ Technology stack:
 - EF
 - Autofac
 - [Auth0](https://auth0.com/)
--   [How to use Auth0 in .NET Core projects](https://auth0.com/blog/securing-blazor-webassembly-apps/#Calling-the-Protected-API)
+   -   [How to use Auth0 in .NET Core projects](https://auth0.com/blog/securing-blazor-webassembly-apps/#Calling-the-Protected-API)
 - Swagger ([Swashbuckle](https://github.com/domaindrivendev/Swashbuckle.AspNetCore))
 - SQL Server
 
