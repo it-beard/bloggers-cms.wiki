@@ -7,7 +7,7 @@ The main entity of the system is **Person**
 - Last name (string)
 - Third Name (string, отчество)
 - Locations (many-to-many)
-- Links (many-to-many)
+- Resources (many-to-many)
 - Info (text)
 - Rate (int) - can be from 0 to 100 and used to understanding how attractable/hot user for the show
 - Status (0 - Archived, 1 - Active)
@@ -27,8 +27,11 @@ The main entity of the system is **Person**
 - IsDefault (bool) - only one location can be the default
 
 
-## Links
+## Resources 
 Just a bunch of string links to the internet-resources about\owned by a person. Link validation should be implemented (https://, dot)
+- ID
+- Name
+- Url
 
 ### Fields 
 - ID
