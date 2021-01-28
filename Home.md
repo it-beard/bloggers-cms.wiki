@@ -5,6 +5,7 @@
 
 ### Development environment
 Deploy to dev env triggered after PR or push to `develop` brunch
+Also can be triggered manually from `Actions` page
 - UI (Pds.Web): https://pds-web-dev.azurewebsites.net
 - API (Pds.Api): https://pds-api-dev.azurewebsites.net 
 
