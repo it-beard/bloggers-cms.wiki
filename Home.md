@@ -9,7 +9,7 @@ Deploy to dev env triggered after PR or push to `develop` brunch
 - API (Pds.Api): https://pds-api-dev.azurewebsites.net 
 
 ### Production environment
-Deploy to prod env triggered after PR or push to `master` brunch
+Deploy to prod env triggered after PR or push to `main` brunch
 - UI (Pds.Web): https://pds-web.azurewebsites.net
 - API (Pds.Api): https://pds-api.azurewebsites.net 
 
