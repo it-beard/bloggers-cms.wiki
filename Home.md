@@ -1,6 +1,19 @@
-People Discovery System (PDS) - a platform that allows the store and use of specific information about people like BIO, location, social links, etc. The platform is creating as a part of the ecosystem of "АйТиБорода" youtube-show and help store information about the new guests of the show.
+## General info
+**People Discovery System (PDS)** - a platform that allows the store and use of specific information about people like BIO, location, social links, etc. The platform is creating as a part of the ecosystem of "АйТиБорода" youtube-show and help store information about the new guests of the show.
 
-Technology stack:
+## Links
+
+### Development environment
+Deploy to dev env triggered after PR or push to `develop` brunch
+- UI (Pds.Web): https://pds-web-dev.azurewebsites.net
+- API (Pds.Api): https://pds-api-dev.azurewebsites.net 
+
+### Production environment
+Deploy to prod env triggered after PR or push to `master` brunch
+- UI (Pds.Web): https://pds-web.azurewebsites.net
+- API (Pds.Api): https://pds-api.azurewebsites.net 
+
+## Technology stack
 - [.NET 5](https://dotnet.microsoft.com/download/dotnet/5.0)
 - [Entity Framework 5](https://docs.microsoft.com/en-us/ef/core/what-is-new/ef-core-5.0/whatsnew)
 - [Autofac](https://autofac.org/)
