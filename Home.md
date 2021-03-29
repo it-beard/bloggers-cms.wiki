@@ -14,6 +14,9 @@ Deploy to prod env triggered after PR or push to `main` brunch
 - UI (Pds.Web): https://pds-web.azurewebsites.net
 - API (Pds.Api): https://pds-api.azurewebsites.net 
 
+### Чат для общения по проекту
+Всё общение с контрибьюторами ведется на discord-сервере "[Родная Айтишка](https://discord.gg/it)", канал "#bloggers-cms"
+
 ## Technology stack
 - [.NET 5](https://dotnet.microsoft.com/download/dotnet/5.0)
 - [Entity Framework 5](https://docs.microsoft.com/en-us/ef/core/what-is-new/ef-core-5.0/whatsnew)
