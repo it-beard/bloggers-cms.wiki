@@ -8,7 +8,7 @@
 - API (проект Pds.Api): https://pds-api-dev.azurewebsites.net 
 - Swagger UI: https://pds-api-dev.azurewebsites.net/swagger
 
-## Чат для общения
+## Общение
 Всё общение с контрибьюторами проекту ведется на discord-сервере "[Родная Айтишка](https://discord.gg/it)", канал "#bloggers-cms"
 
 ## Технологичесикй стек проекта
