@@ -1,5 +1,5 @@
 Вики-меню:
-- [Домашняя](https://github.com/itbeard/people-discovery-system/wiki)
+- [Главная](https://github.com/itbeard/people-discovery-system/wiki)
 - Проектная дока
   - [DB configuration](https://github.com/itbeard/people-discovery-system/wiki/DB-configuration)
   - [Entities](https://github.com/itbeard/people-discovery-system/wiki/Entities)
