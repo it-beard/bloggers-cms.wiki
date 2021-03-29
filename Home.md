@@ -4,7 +4,7 @@
 ## Links
 
 ### Тестовое окружение
-Тестовое окружение обновляется при каждом новом коммите в ветку `develop`
+Тестовое окружение обновляется при каждом новом коммите в ветку `develop`  
 Также, выкатку кода на тестовое окружение можно запустить вручную на странице [`Actions`](https://github.com/itbeard/bloggers-cms/actions)
 - UI (Pds.Web): https://pds-web-dev.azurewebsites.net
 - API (Pds.Api): https://pds-api-dev.azurewebsites.net 
