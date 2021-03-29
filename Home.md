@@ -6,6 +6,7 @@
 Также, выкатку кода на тестовое окружение можно запустить вручную на странице [`Actions`](https://github.com/itbeard/bloggers-cms/actions)
 - Интерфейс (проект Pds.Web): https://pds-web-dev.azurewebsites.net
 - API (проект Pds.Api): https://pds-api-dev.azurewebsites.net 
+- Swagger UI: https://pds-api-dev.azurewebsites.net/swagger
 
 ## Чат для общения
 Всё общение с контрибьюторами проекту ведется на discord-сервере "[Родная Айтишка](https://discord.gg/it)", канал "#bloggers-cms"
