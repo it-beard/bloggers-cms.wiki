@@ -3,7 +3,7 @@
 
 ## Тестовое окружение
 Тестовое окружение обновляется при каждом новом коммите в ветку `develop`  
-Также, выкатку кода на тестовое окружение можно запустить вручную на странице [`Actions`](https://github.com/itbeard/bloggers-cms/actions)
+Также, выкатку кода на тестовое окружение можно запустить вручную на странице [`Actions`](https://github.com/itbeard/bloggers-cms/actions/workflows/deployment-test-action.yml)
 - Интерфейс (проект Pds.Web): https://pds-web-dev.azurewebsites.net
 - API (проект Pds.Api): https://pds-api-dev.azurewebsites.net 
 - Swagger UI: https://pds-api-dev.azurewebsites.net/swagger
