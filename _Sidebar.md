@@ -1,7 +1,7 @@
 Вики-меню:
 - [Главная](https://github.com/itbeard/people-discovery-system/wiki)
 - Проектная дока
-  - [Создание БД](https://github.com/itbeard/people-discovery-system/wiki/Создание-БД)
+  - [Создание БД](https://github.com/itbeard/people-discovery-system/wiki/how-to-create-db)
   - [Entities](https://github.com/itbeard/people-discovery-system/wiki/Entities)
   - [Auth0 configuration](https://github.com/itbeard/people-discovery-system/wiki/Auth0-configuration)
   - [Add user for login](https://github.com/itbeard/people-discovery-system/wiki/Add-new-user-fo-login)
