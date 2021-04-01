@@ -1,4 +1,8 @@
-# Brunch name
-`{first letter of name}` + `{family}` + `/{issue type}` + `/{issue number}`
+# Правила именования веток
+При работе мы делаем свою ветку от `develop` и именуем её следующим образом:   
+`{ник_на_гитхабе}` + `/{тип_задачи}` + `/{номер_задачи}`   
+Всё на английском
 
-**Example:** `akartynnik/feature/17`
+**Примеры:** 
+- `itbeard/feature/17`
+- `itbeard/bug/22`
