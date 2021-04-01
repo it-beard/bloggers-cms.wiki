@@ -1,5 +1,5 @@
 Вики-меню:
-- [Главная](https://github.com/itbeard/people-discovery-system/wiki)
+- [Главная](https://github.com/it-beard/bloggers-cms/wiki)
 - Проектная дока
   - [Создание БД](https://github.com/it-beard/bloggers-cms/wiki/how-to-create-db)
   - [Auth0 configuration](https://github.com/it-beard/bloggers-cms/wiki/Auth0-configuration)
