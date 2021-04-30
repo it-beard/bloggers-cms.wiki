@@ -1,5 +1,15 @@
-On this page we describe all rules that must be used while coding of the project
+На этой странице собраны договоренности, которых мы придержиаемся при написании кода на проекте.
 
-- We use UUID (GUID) as a unique identifier of entity (in the code and on DB side)
+- Мы используем UUID (GUID) в качестве уникальных идентификаторов сущносте (в коде и на стороне БД)
   - [Online Guid Generator](https://www.guidgenerator.com/)
-- An official Microsoft Naming Conventions: https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines
+- При возникновении спорных ситуаций руководствуемся официальными Naming Conventions: https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines
+- Всегда используем полную нотацию if с фигурными скобками
+```
+if(true)
+{
+   body
+}
+```
+- Асинхронные методы должны иметь постфикс `Async` независимо от модификатора доступа
+- Все компоненты blazor, имеющие роуты (страницы) должны наследоваться от `BasePageComponent`
+- Авторизация страниц blazor неявно наследуется от `BasePageComponent`, соответственно аттрибут `[Authorize]` в наследниках не нужен
