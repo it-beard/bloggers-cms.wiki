@@ -1,13 +1,6 @@
 ## Общая информация
 **Bloggers CMS** (старое название "People Discovery System") - это система управления контентом, разрабатываемая специально под задачи блогеров. Платформа разрабатывается как часть экосистемы вокруг проекта ["АйТиБорода"](https://itbeard.com).
 
-## Тестовое окружение
-Тестовое окружение обновляется при каждом новом коммите в ветку `develop`  
-Также, выкатку кода на тестовое окружение можно запустить вручную на странице [`Actions`](https://github.com/itbeard/bloggers-cms/actions/workflows/deployment-test-action.yml)
-- Интерфейс (проект Pds.Web): https://pds-web-dev.azurewebsites.net
-- API (проект Pds.Api): https://pds-api-dev.azurewebsites.net 
-- Swagger UI: https://pds-api-dev.azurewebsites.net/swagger
-
 ## Общение
 Всё общение с контрибьюторами проекту ведется на discord-сервере "[Родная Айтишка](https://discord.gg/it)", канал "#bloggers-cms"
 
