@@ -12,11 +12,11 @@ The first value tells Auth0 which URL to call back after users authenticate.
 The second value tells Auth0 which URL users should be redirected to after they logout.
 * Обновите содержимое файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`:
    * `Auth0:Authority` = `Domain` из Aut0
-   * `Auth0:ClientId` = `Client ID` из Aut0
+   * `Auth0:ClientId` = `https://` + `Client ID` из Aut0 (пример `https://test-app.auth0.com`)
 * Обновите содержимое файла `bloggers-cms/Pds/Pds.Api/appsettings.json `:
    * `Auth0:Authority` = `Domain` из Aut0
    * `Auth0:ApiIdentifier` = `Identifier` из созданного API в Aut0
-   * `Auth0:AllowedAppId` = `Client ID` приложения Aut0 (тоже самое, что и `Auth0:ClientId` из файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`)
+   * `Auth0:AllowedAppId` = тоже самое, что и `Auth0:ClientId` из файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`(смотри выше)
 
 
 4. Add `Rule` with emails whitelist on Auth0 side
