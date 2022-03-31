@@ -4,7 +4,7 @@
 ## Настройка собственного приложения для авторизации
 Будет дополнено, описание ниже устарело
 1. Зарегистрируйтесь в Auth0
-2. Создайте `Application` типа `Single Page Application` и `API` (поле `Identifier` запишите по своему вкусу и запомните, оно пригодится дальше)
+2. Создайте `Application` типа `Single Page Application`
 * Запишите `Domain` и `Client ID` на странице `Settings`
 * В поле `Allowed Callback URLs` внесите `https://{домен_вашего_фронтенда}/authentication/login-callback`.
 The first value tells Auth0 which URL to call back after users authenticate.
@@ -13,6 +13,7 @@ The second value tells Auth0 which URL users should be redirected to after they 
 * Обновите содержимое файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`:
    * `Auth0:Authority` = `Domain` из Aut0
    * `Auth0:ClientId` = `https://` + `Client ID` из Aut0 (пример `https://test-app.auth0.com`)
+3. В Aut0 создайте `API` (поле `Identifier` придумате по своему вкусу и запомните, оно пригодится дальше)
 * Обновите содержимое файла `bloggers-cms/Pds/Pds.Api/appsettings.json `:
    * `Auth0:Authority` = `Domain` из Aut0
    * `Auth0:ApiIdentifier` = `Identifier` из созданного API в Aut0
