@@ -19,6 +19,7 @@ The second value tells Auth0 which URL users should be redirected to after they 
    * `Auth0:ApiIdentifier` = `Identifier` из созданного API в Aut0
    * `Auth0:AllowedAppId` = тоже самое, что и `Auth0:ClientId` из файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`(смотри выше)
 
+4. В Auth0 удалите базу данных на вкладке `Authentication- Database` или уберите связь вашего `Application` с этой базой, что бы оставить возможность логине только через Google
 
 4. Add `Rule` with emails whitelist on Auth0 side
 
