@@ -4,16 +4,19 @@
 ## Настройка собственного приложения для авторизации
 Будет дополнено, описание ниже устарело
 1. Зарегистрируйтесь в Auth0
-2. Создайте `Application` типа `Single Page Application`
+2. Создайте `Application` типа `Single Page Application` и `API` (поле `Identifier` запишите по своему вкусу и запомните, оно пригодится дальше)
 * Запишите `Domain` и `Client ID` на странице `Settings`
 * В поле `Allowed Callback URLs` внесите `https://{домен_вашего_фронтенда}/authentication/login-callback`.
 The first value tells Auth0 which URL to call back after users authenticate.
 * В поле `Allowed Logout URLs` внесите `https://{домен_вашего_фронтенда}`.
 The second value tells Auth0 which URL users should be redirected to after they logout.
-* Обновите содержимое файла ` bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`:
+* Обновите содержимое файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`:
    * `Auth0:Authority` = `Domain` из Aut0
    * `Auth0:ClientId` = `Client ID` из Aut0
-
+* Обновите содержимое файла `bloggers-cms/Pds/Pds.Api/appsettings.json `:
+   * `Auth0:Authority` = `Domain` из Aut0
+   * `Auth0:ApiIdentifier` = `Identifier` из созданного API в Aut0
+   * `Auth0:AllowedAppId` = `Client ID` приложения Aut0 (тоже самое, что и `Auth0:ClientId` из файла `bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`)
 
 
 4. Add `Rule` with emails whitelist on Auth0 side
