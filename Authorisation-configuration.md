@@ -3,9 +3,19 @@
 
 ## Настройка собственного приложения для авторизации
 Будет дополнено, описание ниже устарело
-1. Register on Auth0
-2. Create `Application` for UI and `API` for backend, populate `appsettings.json` in Pds.Web & Pds.Api
-3. Delete default `Database` connection in Auth0
+1. Зарегистрируйтесь в Auth0
+2. Создайте `Application` типа `Single Page Application`
+* Запишите `Domain` и `Client ID` на странице `Settings`
+* В поле `Allowed Callback URLs` внесите `https://{домен_вашего_фронтенда}/authentication/login-callback`.
+The first value tells Auth0 which URL to call back after users authenticate.
+* В поле `Allowed Logout URLs` внесите `https://{домен_вашего_фронтенда}`.
+The second value tells Auth0 which URL users should be redirected to after they logout.
+* Обновите содержимое файла ` bloggers-cms/Pds/Pds.Web/wwwroot/appsettings.Production.json`:
+   * `Auth0:Authority` = `Domain` из Aut0
+   * `Auth0:ClientId` = `Client ID` из Aut0
+
+
+
 4. Add `Rule` with emails whitelist on Auth0 side
 
 ## Полезные ссылки
