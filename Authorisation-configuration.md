@@ -23,7 +23,8 @@ The second value tells Auth0 which URL users should be redirected to after they 
 
 5. В Auth0 в настройках `Tenant` установите значение `Default Audience` равное `Identifier` созданного выше API
 
-6. Add `Rule` with emails whitelist on Auth0 side
+6. Добавьте `Rule` в котором явно пропишите, какие емейлы имеют доступ к авторизации
+* Пройдите в меню `Auth Pipeline - Rules`
 
 ## Полезные ссылки
 Инструкция по настроке Auth0 в Blazor: https://auth0.com/blog/securing-blazor-webassembly-apps/
