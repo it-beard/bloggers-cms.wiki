@@ -1,6 +1,6 @@
 ## Настройка собственного приложения для авторизации
 
-1. Зарегистрируйтесь в Auth0
+1. Зарегистрируйтесь в [Auth0](https://auth0.com/)
 2. Создайте `Application` типа `Single Page Application`
 * Запишите `Domain` и `Client ID` на странице `Settings`
 * В поле `Allowed Callback URLs` внесите `https://{домен_вашего_фронтенда}/authentication/login-callback`.
